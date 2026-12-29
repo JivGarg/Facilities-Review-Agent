@@ -55,51 +55,97 @@ flowchart TD
 
 ## Setup
 
-Needs Python 3.11 or newer. On Windows:
+Tested with Python 3.11 on Windows. The sample data is included, so there is nothing to generate first.
+
+1. Create an empty folder, open a terminal in it and download the project. The dot at the end puts the files
+   straight into that folder:
+
+   ```powershell
+   git clone <repository-url> .
+   ```
+
+2. Create an environment and install the packages:
+
+   ```powershell
+   python -m venv .venv
+   .venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
+
+   On Mac or Linux, activate it with `source .venv/bin/activate`.
+
+3. Start the app:
+
+   ```powershell
+   streamlit run app.py
+   ```
+
+It opens in your browser, at http://localhost:8501. Press `Ctrl+C` in the terminal to stop it.
+
+## Try the demo
+
+Steps 1 to 3 need no key.
+
+1. **Run Review tab:** click **Process files**, then keep the month on 2026-11. You should see 14 of 45 work
+   orders late, and 5 of 5 issues not reviewed.
+2. Click **Build deck**, then **Download deck**. It is marked DRAFT, because the issues are not reviewed yet.
+3. **Data Issues tab:** choose month 2026-11, tick every row in the **reviewed** column and click
+   **Save reviews**. Build the November deck again, and the DRAFT mark is gone.
+4. **Sidebar:** paste your own Gemini API key, press Enter and choose a model. You can get a free key from
+   [Google AI Studio](https://aistudio.google.com/apikey). If one model reaches its daily limit, choose another.
+5. **Ask tab:** try these questions, and open **Functions used and source rows** under each answer.
+   - Why did cooling in Gurugram Building A go over budget in November 2026?
+   - Which vendor is late most often in Singapore?
+   - How satisfied are the tenants in Singapore? (The data can't answer this, and the agent should say so.)
+6. **Add City tab:** click **Suggest a mapping with AI** for Tokyo, whose files are in Japanese. Check the
+   suggestion, type your name and click **Approve and process**. Tokyo now appears in every total. It also
+   brings its own data issues, so the November deck becomes a DRAFT again.
+
+To start over, delete `config/mappings/tokyo.json` and `data/issues.csv`, then click **Process files**.
+
+## Your Gemini key
+
+The key you paste into the app stays in memory for your browser session. It is never saved or logged, and
+refreshing the page clears it. The app never uses a key stored on the server or in `.env`.
+
+| Needs a key | Works without a key |
+|---|---|
+| Chatbot, AI mapping, draft messages | Processing files, totals, decks, reviewing issues |
+
+## Put it online
+
+The app needs a Python server, so GitHub Pages cannot run it. Streamlit Community Cloud can:
+
+1. Push the project to GitHub. `.gitignore` keeps `.env` out.
+2. Sign in at [share.streamlit.io](https://share.streamlit.io) and create an app from the repository, with
+   `app.py` as the main file and Python 3.11.
+3. Do not add a Gemini key to the app's secrets. Each visitor brings their own.
+
+## Command line tools
+
+These are optional. The first four need no key:
 
 ```powershell
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
+python generate_raw_inputs.py               # Make the sample files again
+python consolidate.py                       # Clean the files
+python check_pipeline.py                    # Score the cleaning
+python build_deck.py --month 2026-11        # Build a deck
+python mapper.py --city Tokyo --test        # Score the AI mapping
+python agent.py "Which vendor is late most often in Singapore?"
+python run_tests.py                         # Ask all 25 test questions
 ```
 
-Run:
-
-```powershell
-python generate_raw_inputs.py
-python consolidate.py
-python check_pipeline.py
-streamlit run app.py
-```
-
-### Gemini key
-
-**In the app, bring your own key.** Paste it into the sidebar and choose a model. You can get a free key from
-[Google AI Studio](https://aistudio.google.com/apikey). The key stays in memory for your browser session. It
-is never saved or logged, and the app never uses the key in `.env`. Totals, decks and issue reviews work
-without a key.
-
-**The command line tools** `mapper.py`, `agent.py` and `run_tests.py` read a file called `.env`. The second
-line is optional:
+The last three read your key from a file called `.env` in the project folder. The second line is optional:
 
 ```
 GEMINI_API_KEY=your-key
-GEMINI_MODEL=gemini-3.8-flash
-```
-
-Other useful commands:
-
-```powershell
-python build_deck.py --month 2026-11
-python mapper.py --city Tokyo --test
-python agent.py "Which vendor is late most often in Singapore?"
-python run_tests.py
+GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
 ## Design choices
 
-- **Python does all the maths.** Gemini suggests mappings, picks functions and explains results. It never
-  calculates.
+- **Python does all the maths.** Gemini suggests mappings, picks functions and explains results. It is
+  told never to calculate.
 - **Nothing is guessed.** A bad row is left out and logged. It is not filled in or corrected.
 - **A new city needs only a mapping file.** `consolidate.py` contains no city names or city rules.
 - **A person approves every mapping.** Code first checks that the columns exist, dates and amounts can be
@@ -107,7 +153,7 @@ python run_tests.py
 - **Little data goes to the AI for mapping:** only the headers and 5 sample rows per table.
 - **Every result carries its source rows,** and says how many bad rows were left out.
 - **File content is treated as data.** The prompts tell Gemini to ignore any instructions inside files.
-- **Visitors use their own key.** The app cannot fall back to the owner's key, even by mistake.
+- **Visitors use their own key.** The app never falls back to a key in `.env`.
 - **At most 6 function calls per question,** to limit cost and stop endless loops.
 
 ## Results
@@ -132,7 +178,8 @@ vague category "その他" ("other").
 
 ### Agent (`run_tests.py`)
 
-Model: `gemini-3.5-flash-lite`. Both runs were complete, with no Gemini errors.
+Model: `gemini-3.5-flash-lite`. Every question was answered in both runs. Some calls had to be retried
+because Gemini was busy.
 
 | Question type | Run 1 | Run 2 |
 |---|---|---|
