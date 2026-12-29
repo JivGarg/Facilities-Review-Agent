@@ -1,0 +1,20 @@
+﻿Job ID,Building,Trade,Vendor,Opened On,Closed On,Due Days
+GUR-0701,A, Plumbing ,PipeFix,02/07/2026,02/07/2026,3
+GUR-0702,A,Electrical,VoltFix,02/07/2026,03/07/2026,2
+GUR-0703,A,Plumbing,PipeFix,03/07/2026,03/07/2026,3
+GUR-0704,C,Plumbing,PipeFix,04/07/2026,05/07/2026,3
+GUR-0705,C, Electrical ,VoltFix,04/07/2026,04/07/2026,2
+GUR-0706,C,Cooling,CoolFix,06/07/2026,13/07/2026,2
+GUR-0707,A,Cooling,CoolFix,08/07/2026,09/07/2026,2
+GUR-0708,B,Electrical,VoltFix,14/07/2026,19/07/2026,2
+GUR-0709,C, Cooling ,CoolFix,15/07/2026,19/07/2026,2
+GUR-0710,C,Electrical,VoltFix,16/07/2026,18/07/2026,2
+GUR-0711,A,Electrical,VoltFix,19/07/2026,20/07/2026,2
+GUR-0712,B,Cooling,CoolFix,19/07/2026,19/07/2026,2
+GUR-0713,B,Cooling,CoolFix,21/07/2026,21/07/2026,2
+GUR-0714,B, Plumbing ,PipeFix,21/07/2026,21/07/2026,3
+GUR-0715,B,Electrical,VoltFix,23/07/2026,25/07/2026,2
+GUR-0715,B,Electrical,VoltFix,23/07/2026,25/07/2026,2
+GUR-0716,A, Cooling ,CoolFix,24/07/2026,28/07/2026,2
+GUR-0717,C,Plumbing,PipeFix,24/07/2026,27/07/2026,3
+GUR-0718,B, Plumbing ,PipeFix,27/07/2026,01/08/2026,3

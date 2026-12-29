@@ -1,0 +1,32 @@
+{
+  "city": "Sydney",
+  "currency": "AUD",
+  "date_format": "%Y-%m-%d",
+  "month_format": "%m/%Y",
+  "columns": {
+    "costs": {
+      "building": "Site",
+      "month": "Reporting Month",
+      "category": "Expense Line",
+      "budget": "Forecast",
+      "actual": "Spend"
+    },
+    "work_orders": {
+      "id": "WO Number",
+      "building": "Site",
+      "category": "Service",
+      "vendor": "Supplier",
+      "opened": "Raised",
+      "closed": "Finished",
+      "due_days": "Target Days"
+    }
+  },
+  "categories": {
+    "HVAC": "cooling",
+    "Janitorial": "cleaning",
+    "Security Patrol": "security",
+    "Building Upkeep": "repairs",
+    "Pipes & Drains": "plumbing",
+    "Electrics": "electrical"
+  }
+}

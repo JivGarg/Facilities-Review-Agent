@@ -1,0 +1,32 @@
+{
+  "city": "Gurugram",
+  "currency": "INR",
+  "date_format": "%d/%m/%Y",
+  "month_format": "%Y-%m",
+  "columns": {
+    "costs": {
+      "building": "Building",
+      "month": "Month",
+      "category": "Category",
+      "budget": "Budget (INR)",
+      "actual": "Actual (INR)"
+    },
+    "work_orders": {
+      "id": "Job ID",
+      "building": "Building",
+      "category": "Trade",
+      "vendor": "Vendor",
+      "opened": "Opened On",
+      "closed": "Closed On",
+      "due_days": "Due Days"
+    }
+  },
+  "categories": {
+    "Cooling": "cooling",
+    "Cleaning": "cleaning",
+    "Security": "security",
+    "Repairs": "repairs",
+    "Plumbing": "plumbing",
+    "Electrical": "electrical"
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "seed": 65,
+  "planted_errors": [
+    {
+      "file": "raw/gurugram/2026-07_work_orders.csv",
+      "line": 17,
+      "error": "duplicate_row",
+      "column": null,
+      "correct_value": null
+    },
+    {
+      "file": "raw/gurugram/2026-08_costs.csv",
+      "line": 6,
+      "error": "duplicate_row",
+      "column": null,
+      "correct_value": null
+    },
+    {
+      "file": "raw/gurugram/2026-08_work_orders.csv",
+      "line": 15,
+      "error": "closed_before_opened",
+      "column": "closed",
+      "correct_value": "2026-08-24"
+    },
+    {
+      "file": "raw/gurugram/2026-09_costs.csv",
+      "line": 4,
+      "error": "missing_value",
+      "column": "actual",
+      "correct_value": "147646"
+    },
+    {
+      "file": "raw/gurugram/2026-09_work_orders.csv",
+      "line": 4,
+      "error": "unknown_category",
+      "column": "category",
+      "correct_value": "plumbing"
+    },
+    {
+      "file": "raw/gurugram/2026-10_costs.csv",
+      "line": 6,
+      "error": "unknown_category",
+      "column": "category",
+      "correct_value": "cooling"
+    },
+    {
+      "file": "raw/gurugram/2026-10_work_orders.csv",
+      "line": 14,
+      "error": "missing_value",
+      "column": "vendor",
+      "correct_value": "VoltFix"
+    },
+    {
+      "file": "raw/gurugram/2026-11_work_orders.csv",
+      "line": 8,
+      "error": "invalid_date",
+      "column": "opened",
+      "correct_value": "2026-11-09"
+    },
+    {
+      "file": "raw/singapore/2026-06_costs.csv",
+      "line": 7,
+      "error": "unknown_category",
+      "column": "category",
+      "correct_value": "cleaning"
+    },
+    {
+      "file": "raw/singapore/2026-06_work_orders.csv",
+      "line": 2,
+      "error": "closed_before_opened",
+      "column": "closed",
+      "correct_value": "2026-06-03"
+    },
+    {
+      "file": "raw/singapore/2026-07_work_orders.csv",
+      "line": 3,
+      "error": "duplicate_row",
+      "column": null,
+      "correct_value": null
+    },
+    {
+      "file": "raw/singapore/2026-08_work_orders.csv",
+      "line": 3,
+      "error": "invalid_date",
+      "column": "closed",
+      "correct_value": "2026-08-03"
+    },
+    {
+      "file": "raw/singapore/2026-09_costs.csv",
+      "line": 7,
+      "error": "duplicate_row",
+      "column": null,
+      "correct_value": null
+    },
+    {
+      "file": "raw/singapore/2026-10_work_orders.csv",
+      "line": 2,
+      "error": "missing_value",
+      "column": "vendor",
+      "correct_value": "CoolFix"
+    },
+    {
+      "file": "raw/singapore/2026-11_costs.csv",
+      "line": 7,
+      "error": "missing_value",
+      "column": "actual",
+      "correct_value": "1919"
+    },
+    {
+      "file": "raw/singapore/2026-11_work_orders.csv",
+      "line": 8,
+      "error": "unknown_category",
+      "column": "category",
+      "correct_value": "cooling"
+    },
+    {
+      "file": "raw/sydney/2026-07_costs.csv",
+      "line": 8,
+      "error": "missing_value",
+      "column": "actual",
+      "correct_value": "2583"
+    },
+    {
+      "file": "raw/sydney/2026-07_work_orders.csv",
+      "line": 4,
+      "error": "invalid_date",
+      "column": "opened",
+      "correct_value": "2026-07-06"
+    },
+    {
+      "file": "raw/sydney/2026-08_work_orders.csv",
+      "line": 5,
+      "error": "unknown_category",
+      "column": "category",
+      "correct_value": "electrical"
+    },
+    {
+      "file": "raw/sydney/2026-09_costs.csv",
+      "line": 7,
+      "error": "unknown_category",
+      "column": "category",
+      "correct_value": "cleaning"
+    },
+    {
+      "file": "raw/sydney/2026-09_work_orders.csv",
+      "line": 3,
+      "error": "missing_value",
+      "column": "vendor",
+      "correct_value": "VoltFix"
+    },
+    {
+      "file": "raw/sydney/2026-10_work_orders.csv",
+      "line": 11,
+      "error": "duplicate_row",
+      "column": null,
+      "correct_value": null
+    },
+    {
+      "file": "raw/sydney/2026-11_costs.csv",
+      "line": 8,
+      "error": "duplicate_row",
+      "column": null,
+      "correct_value": null
+    },
+    {
+      "file": "raw/sydney/2026-11_work_orders.csv",
+      "line": 7,
+      "error": "closed_before_opened",
+      "column": "closed",
+      "correct_value": "2026-11-12"
+    },
+    {
+      "file": "new_city/tokyo/2026-07_work_orders.csv",
+      "line": 8,
+      "error": "invalid_date",
+      "column": "opened",
+      "correct_value": "2026-07-15"
+    },
+    {
+      "file": "new_city/tokyo/2026-08_work_orders.csv",
+      "line": 13,
+      "error": "closed_before_opened",
+      "column": "closed",
+      "correct_value": "2026-08-28"
+    },
+    {
+      "file": "new_city/tokyo/2026-09_costs.csv",
+      "line": 3,
+      "error": "missing_value",
+      "column": "actual",
+      "correct_value": "311677"
+    },
+    {
+      "file": "new_city/tokyo/2026-09_work_orders.csv",
+      "line": 5,
+      "error": "missing_value",
+      "column": "vendor",
+      "correct_value": "PipeFix"
+    },
+    {
+      "file": "new_city/tokyo/2026-10_costs.csv",
+      "line": 8,
+      "error": "duplicate_row",
+      "column": null,
+      "correct_value": null
+    },
+    {
+      "file": "new_city/tokyo/2026-10_work_orders.csv",
+      "line": 12,
+      "error": "duplicate_row",
+      "column": null,
+      "correct_value": null
+    },
+    {
+      "file": "new_city/tokyo/2026-11_costs.csv",
+      "line": 8,
+      "error": "unknown_category",
+      "column": "category",
+      "correct_value": "security"
+    },
+    {
+      "file": "new_city/tokyo/2026-11_work_orders.csv",
+      "line": 13,
+      "error": "unknown_category",
+      "column": "category",
+      "correct_value": "electrical"
+    }
+  ],
+  "correct_totals": {
+    "Gurugram": {
+      "2026-06": {
+        "budget": 1650000,
+        "budget_inr": 1650000.0,
+        "actual": 1572808,
+        "actual_inr": 1572808.0,
+        "work_orders": 18,
+        "late_work_orders": 5
+      },
+      "2026-07": {
+        "budget": 1650000,
+        "budget_inr": 1650000.0,
+        "actual": 1583472,
+        "actual_inr": 1583472.0,
+        "work_orders": 18,
+        "late_work_orders": 5
+      },
+      "2026-08": {
+        "budget": 1650000,
+        "budget_inr": 1650000.0,
+        "actual": 1579450,
+        "actual_inr": 1579450.0,
+        "work_orders": 17,
+        "late_work_orders": 8
+      },
+      "2026-09": {
+        "budget": 1500000,
+        "budget_inr": 1500000.0,
+        "actual": 1440204,
+        "actual_inr": 1440204.0,
+        "work_orders": 17,
+        "late_work_orders": 5
+      },
+      "2026-10": {
+        "budget": 1490000,
+        "budget_inr": 1490000.0,
+        "actual": 1445000,
+        "actual_inr": 1445000.0,
+        "work_orders": 17,
+        "late_work_orders": 3
+      },
+      "2026-11": {
+        "budget": 1650000,
+        "budget_inr": 1650000.0,
+        "actual": 1656073,
+        "actual_inr": 1656073.0,
+        "work_orders": 23,
+        "late_work_orders": 9
+      }
+    },
+    "Singapore": {
+      "2026-06": {
+        "budget": 19820,
+        "budget_inr": 1298210.0,
+        "actual": 19045,
+        "actual_inr": 1247447.5,
+        "work_orders": 11,
+        "late_work_orders": 3
+      },
+      "2026-07": {
+        "budget": 21840,
+        "budget_inr": 1430520.0,
+        "actual": 20975,
+        "actual_inr": 1373862.5,
+        "work_orders": 12,
+        "late_work_orders": 2
+      },
+      "2026-08": {
+        "budget": 21840,
+        "budget_inr": 1430520.0,
+        "actual": 20711,
+        "actual_inr": 1356570.5,
+        "work_orders": 11,
+        "late_work_orders": 5
+      },
+      "2026-09": {
+        "budget": 21840,
+        "budget_inr": 1430520.0,
+        "actual": 20904,
+        "actual_inr": 1369212.0,
+        "work_orders": 12,
+        "late_work_orders": 4
+      },
+      "2026-10": {
+        "budget": 21840,
+        "budget_inr": 1430520.0,
+        "actual": 21028,
+        "actual_inr": 1377334.0,
+        "work_orders": 11,
+        "late_work_orders": 3
+      },
+      "2026-11": {
+        "budget": 19820,
+        "budget_inr": 1298210.0,
+        "actual": 18948,
+        "actual_inr": 1241094.0,
+        "work_orders": 11,
+        "late_work_orders": 2
+      }
+    },
+    "Sydney": {
+      "2026-06": {
+        "budget": 23490,
+        "budget_inr": 1320138.0,
+        "actual": 22529,
+        "actual_inr": 1266129.8,
+        "work_orders": 12,
+        "late_work_orders": 4
+      },
+      "2026-07": {
+        "budget": 20820,
+        "budget_inr": 1170084.0,
+        "actual": 20148,
+        "actual_inr": 1132317.6,
+        "work_orders": 11,
+        "late_work_orders": 3
+      },
+      "2026-08": {
+        "budget": 23490,
+        "budget_inr": 1320138.0,
+        "actual": 22404,
+        "actual_inr": 1259104.8,
+        "work_orders": 11,
+        "late_work_orders": 4
+      },
+      "2026-09": {
+        "budget": 21350,
+        "budget_inr": 1199870.0,
+        "actual": 20479,
+        "actual_inr": 1150919.8,
+        "work_orders": 11,
+        "late_work_orders": 3
+      },
+      "2026-10": {
+        "budget": 23490,
+        "budget_inr": 1320138.0,
+        "actual": 22757,
+        "actual_inr": 1278943.4,
+        "work_orders": 12,
+        "late_work_orders": 7
+      },
+      "2026-11": {
+        "budget": 23490,
+        "budget_inr": 1320138.0,
+        "actual": 22592,
+        "actual_inr": 1269670.4,
+        "work_orders": 11,
+        "late_work_orders": 3
+      }
+    },
+    "Tokyo": {
+      "2026-06": {
+        "budget": 2655160,
+        "budget_inr": 1539992.8,
+        "actual": 2557740,
+        "actual_inr": 1483489.2,
+        "work_orders": 12,
+        "late_work_orders": 4
+      },
+      "2026-07": {
+        "budget": 2655160,
+        "budget_inr": 1539992.8,
+        "actual": 2520577,
+        "actual_inr": 1461934.66,
+        "work_orders": 11,
+        "late_work_orders": 3
+      },
+      "2026-08": {
+        "budget": 2655160,
+        "budget_inr": 1539992.8,
+        "actual": 2520259,
+        "actual_inr": 1461750.22,
+        "work_orders": 11,
+        "late_work_orders": 2
+      },
+      "2026-09": {
+        "budget": 2324130,
+        "budget_inr": 1347995.4,
+        "actual": 2224952,
+        "actual_inr": 1290472.16,
+        "work_orders": 11,
+        "late_work_orders": 4
+      },
+      "2026-10": {
+        "budget": 2655160,
+        "budget_inr": 1539992.8,
+        "actual": 2543946,
+        "actual_inr": 1475488.68,
+        "work_orders": 12,
+        "late_work_orders": 2
+      },
+      "2026-11": {
+        "budget": 2344820,
+        "budget_inr": 1359995.6,
+        "actual": 2231627,
+        "actual_inr": 1294343.66,
+        "work_orders": 11,
+        "late_work_orders": 5
+      }
+    }
+  },
+  "tokyo_mapping": {
+    "city": "Tokyo",
+    "currency": "JPY",
+    "date_format": "%Y/%m/%d",
+    "month_format": "%Y年%m月",
+    "columns": {
+      "costs": {
+        "building": "建物",
+        "month": "対象月",
+        "category": "費目",
+        "budget": "予算（円）",
+        "actual": "実績（円）"
+      },
+      "work_orders": {
+        "id": "作業番号",
+        "building": "建物",
+        "category": "作業種別",
+        "vendor": "業者",
+        "opened": "受付日",
+        "closed": "完了日",
+        "due_days": "期限日数"
+      }
+    },
+    "categories": {
+      "空調": "cooling",
+      "清掃": "cleaning",
+      "警備": "security",
+      "修繕": "repairs",
+      "給排水": "plumbing",
+      "電気": "electrical"
+    }
+  }
+}

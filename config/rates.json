@@ -1,0 +1,9 @@
+{
+  "note": "Fixed sample rates for the demo, not real market rates.",
+  "to_inr": {
+    "INR": 1.0,
+    "SGD": 65.5,
+    "AUD": 56.2,
+    "JPY": 0.58
+  }
+}

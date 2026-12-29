@@ -1,0 +1,13 @@
+﻿Ticket No,Property,Work Type,Contractor,Reported Date,Completed Date,SLA Days
+SIN-0601,S1,Power,VoltFix,01 Jun 2026,31 May 2026,2
+SIN-0602,S1, Water Works ,PipeFix,03 Jun 2026,03 Jun 2026,3
+SIN-0603,S2,Power,VoltFix,04 Jun 2026,05 Jun 2026,2
+SIN-0604,S2,Water Works,PipeFix,06 Jun 2026,14 Jun 2026,3
+SIN-0605,S1, Air-Con ,CoolFix,08 Jun 2026,11 Jun 2026,2
+SIN-0606,S1,Power,VoltFix,09 Jun 2026,09 Jun 2026,2
+SIN-0607,S1,Air-Con,CoolFix,10 Jun 2026,12 Jun 2026,2
+SIN-0608,S1,Water Works,PipeFix,12 Jun 2026,14 Jun 2026,3
+SIN-0609,S2,Air-Con,CoolFix,14 Jun 2026,20 Jun 2026,2
+SIN-0610,S2, Water Works ,PipeFix,22 Jun 2026,23 Jun 2026,3
+SIN-0611,S2, Power ,VoltFix,23 Jun 2026,25 Jun 2026,2
+SIN-0612,S2,Air-Con,CoolFix,26 Jun 2026,28 Jun 2026,2

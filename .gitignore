@@ -1,0 +1,27 @@
+# Secrets: never commit these
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Made by running the project
+data/clean/
+data/issues.csv
+data/runs/llm_calls.jsonl
+data/runs/partial_*.csv
+output/
+
+# Private working notes
+CLAUDE.md
+PROGRESS.md
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,32 @@
+{
+  "city": "Singapore",
+  "currency": "SGD",
+  "date_format": "%d %b %Y",
+  "month_format": "%b %Y",
+  "columns": {
+    "costs": {
+      "building": "Property",
+      "month": "Period",
+      "category": "Cost Type",
+      "budget": "Approved Budget",
+      "actual": "Amount Spent"
+    },
+    "work_orders": {
+      "id": "Ticket No",
+      "building": "Property",
+      "category": "Work Type",
+      "vendor": "Contractor",
+      "opened": "Reported Date",
+      "closed": "Completed Date",
+      "due_days": "SLA Days"
+    }
+  },
+  "categories": {
+    "Air-Con": "cooling",
+    "Cleaning Services": "cleaning",
+    "Guard Services": "security",
+    "Maintenance": "repairs",
+    "Water Works": "plumbing",
+    "Power": "electrical"
+  }
+}

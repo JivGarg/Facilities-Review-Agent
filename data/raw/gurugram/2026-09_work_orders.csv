@@ -1,0 +1,19 @@
+﻿Job ID,Building,Trade,Vendor,Opened On,Closed On,Due Days
+GUR-0901,A,Cooling,CoolFix,02/09/2026,06/09/2026,2
+GUR-0902,A,Electrical,VoltFix,03/09/2026,04/09/2026,2
+GUR-0903,C,Misc,PipeFix,03/09/2026,03/09/2026,3
+GUR-0904,A, Electrical ,VoltFix,04/09/2026,05/09/2026,2
+GUR-0905,B,Cooling,CoolFix,04/09/2026,08/09/2026,2
+GUR-0906,B,Electrical,VoltFix,04/09/2026,04/09/2026,2
+GUR-0907,C,Electrical,VoltFix,08/09/2026,08/09/2026,2
+GUR-0908,A,Plumbing,PipeFix,11/09/2026,12/09/2026,3
+GUR-0909,B, Plumbing ,PipeFix,12/09/2026,12/09/2026,3
+GUR-0910,C,Electrical,VoltFix,12/09/2026,13/09/2026,2
+GUR-0911,B,Plumbing,PipeFix,13/09/2026,14/09/2026,3
+GUR-0912,A, Cooling ,CoolFix,17/09/2026,21/09/2026,2
+GUR-0913,B,Cooling,CoolFix,18/09/2026,18/09/2026,2
+GUR-0914,A, Plumbing ,PipeFix,19/09/2026,22/09/2026,3
+GUR-0915,C,Cooling,CoolFix,21/09/2026,25/09/2026,2
+GUR-0916,C,Cooling,CoolFix,22/09/2026,28/09/2026,2
+GUR-0917,C,Plumbing,PipeFix,22/09/2026,23/09/2026,3
+GUR-0918,B, Electrical ,VoltFix,27/09/2026,29/09/2026,2
